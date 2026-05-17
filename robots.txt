@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://playbaseballbrosunblocked.github.io/sitemap.xml
